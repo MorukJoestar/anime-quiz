@@ -1,0 +1,120 @@
+{
+    "naruto": {
+      "leicht": [
+        { "question": "Wie heißt Narutos Vater?", "answers": ["Jiraiya", "Minato", "Kakashi", "Sasuke"], "correct": 1 },
+        { "question": "Wie heißt Narutos Sensei in Team 7?", "answers": ["Kakashi", "Iruka", "Asuma", "Jiraiya"], "correct": 0 },
+        { "question": "Wie heißt der Protagonist, der davon träumt, Hokage zu werden?", "answers": ["Sasuke", "Kakashi", "Naruto", "Sai"], "correct": 2 },
+        { "question": "In welchem Dorf lebt Naruto zu Beginn der Serie?", "answers": ["Konohagakure", "Sunagakure", "Kirigakure", "Kumogakure"], "correct": 0 },
+        { "question": "Mit welchem Bijū ist Naruto verbunden?", "answers": ["Shukaku", "Matatabi", "Kurama", "Gyūki"], "correct": 2 },
+        { "question": "Wer sind Narutos Teamkollegen in Team 7?", "answers": ["Sakura & Sasuke", "Hinata & Shino", "Choji & Shikamaru", "Neji & Tenten"], "correct": 0 },
+        { "question": "Wer ist der Sensei von Team 7?", "answers": ["Itachi", "Jiraiya", "Kakashi", "Hiruzen"], "correct": 2 },
+        { "question": "Wie heißt Narutos Mutter?", "answers": ["Tsunade", "Kushina", "Hinata", "Karin"], "correct": 1 },
+        { "question": "Welches Jutsu erzeugt Narutos echte Klone?", "answers": ["Bunshin-Jutsu", "Kage-Bunshin no Jutsu", "Kawarimi", "Henge"], "correct": 1 },
+        { "question": "Welches Mitglied der Akatsuki gibt sich als Madara aus?", "answers": ["Pain", "Kisame", "Obito", "Zetsu"], "correct": 2 },
+        { "question": "Wer wurde später Kazekage von Sunagakure?", "answers": ["Kankurō", "Gaara", "Temari", "Deidara"], "correct": 1 }
+      ],
+      "mittel": [
+        { "question": "Wie heißt Narutos Mutter?", "answers": ["Hinata", "Kushina", "Tsunade", "Sakura"], "correct": 1 },
+        { "question": "Wer lehrte Sakura medizinische Techniken?", "answers": ["Kurenai", "Tsunade", "Sakura", "Tenten"], "correct": 1 },
+        { "question": "Wer war Narutos Mentor, der ihm das Rasengan beibrachte?", "answers": ["Jiraiya", "Orochimaru", "Tsunade", "Kakashi"], "correct": 0 },
+        { "question": "Wer gab Naruto das Chakra der Sechs Pfade?", "answers": ["Madara", "Hagoromo", "Sasuke", "Kaguya"], "correct": 1 },
+        { "question": "Wer war der Jinchūriki des Kyūbi vor Naruto?", "answers": ["Mito Uzumaki", "Kushina Uzumaki", "Minato Namikaze", "Obito Uchiha"], "correct": 1 },
+        { "question": "Welches Genjutsu ist als Mugen Tsukuyomi bekannt?", "answers": ["Tsukuyomi", "Mugen Tsukuyomi", "Kotoamatsukami", "Izanagi"], "correct": 1 },
+        { "question": "Welcher Clan besitzt das Tenseigan?", "answers": ["Uchiha-Clan", "Hyūga-Clan", "Ōtsutsuki-Clan", "Aburame-Clan"], "correct": 2 },
+        { "question": "Was ist der Baryon-Modus?", "answers": ["Form durch Chakra von Naruto & Sasuke", "Form durch Chakra von Kurama & Naruto", "Form von Madara", "Senjutsu-Technik"], "correct": 1 },
+        { "question": "Wer opferte sich, um Gaara nach den Chūnin-Prüfungen zu retten?", "answers": ["Sakura", "Tsunade", "Hinata", "Kurenai"], "correct": 1 },
+        { "question": "Wie heißt Sasukes Gruppe nach seinem Weggang aus Konoha?", "answers": ["Hebi", "Taka", "Kara", "Naka"], "correct": 1 },
+        { "question": "Unter welchem Namen tritt Obito nach dem Timeskip bei Akatsuki auf?", "answers": ["Obito", "Tobi", "Madara", "Zetsu"], "correct": 1 }
+      ],
+      "schwer": [
+        { "question": "Welches Kekkei Genkai besitzt Haku?", "answers": ["Sharingan", "Byakugan", "Hyoton", "Rinnegan"], "correct": 2 },
+        { "question": "Wie heißt das Team rund um Rock Lee und Neji?", "answers": ["Team Guy", "Team Lee", "Team Kurenai", "Team Ten"], "correct": 0 },
+        { "question": "Wer war laut Legende der erste Jinchūriki des Kyūbi?", "answers": ["Mito Uzumaki", "Kushina Uzumaki", "Naruto Uzumaki", "Obito Uchiha"], "correct": 0 },
+        { "question": "Wer gründete die Sound Four als Orochimarus Leibgarde?", "answers": ["Kimimaro", "Itachi", "Zetsu", "Jirōbō"], "correct": 0 },
+        { "question": "Wer war der erste Uchiha mit Mangekyō Sharingan?", "answers": ["Itachi", "Sasuke", "Kakashi", "Madara"], "correct": 3 },
+        { "question": "Welcher Hokage verbündete sich mit Madara trotz Rivalität?", "answers": ["Hashirama Senju", "Tobirama Senju", "Hiruzen Sarutobi", "Minato Namikaze"], "correct": 0 },
+        { "question": "Wie hieß Danzōs geheime ANBU-Einheit?", "answers": ["Root", "Team Guy", "Asa", "Anbu Black Ops"], "correct": 0 },
+        { "question": "Welches verbotene Jutsu nutzte Danzō, um Sharingan-Kraft zu verwenden?", "answers": ["Izanagi", "Edo Tensei", "Tsukuyomi", "Kotoamatsukami"], "correct": 0 },
+        { "question": "Wer versiegelte den Kyūbi nach dem Kampf gegen Madara?", "answers": ["Hashirama Senju", "Mito Uzumaki", "Hiruzen Sarutobi", "Kushina Uzumaki"], "correct": 1 },
+        { "question": "Welcher Clan ist für Versiegelungstechniken bekannt?", "answers": ["Uzumaki-Clan", "Uchiha-Clan", "Hyūga-Clan", "Senju-Clan"], "correct": 0 }
+      ]
+    },
+    "onepiece": {
+      "leicht": [
+        { "question": "Wer ist der Kapitän der Strohhutbande?", "answers": ["Zorro", "Sanji", "Luffy", "Usopp"], "correct": 2 },
+        { "question": "Wer ist der Arzt der Strohhutbande?", "answers": ["Robin", "Chopper", "Brook", "Franky"], "correct": 1 },
+        { "question": "Wie heißt Monkey D. Ruffys Vater?", "answers": ["Garp", "Dragon", "Rayleigh", "Whitebeard"], "correct": 1 },
+        { "question": "Wie wird die Strohhutbande auf Japanisch genannt?", "answers": ["Mugiwara", "Roronoa", "Kaizoku", "Suna"], "correct": 0 },
+        { "question": "Wie heißt das erste Schiff der Strohhutbande?", "answers": ["Going Merry", "Sunny", "Red Force", "Thousand Sunny"], "correct": 0 },
+        { "question": "Wer ist der König der Fischmenscheninsel?", "answers": ["Neptune", "Franky", "Shirahoshi", "Pudding"], "correct": 0 },
+        { "question": "Wer hat die Thousand Sunny entworfen?", "answers": ["Usopp", "Brook", "Franky", "Chopper"], "correct": 2 },
+        { "question": "Wer half Zoro zuerst auf der Grand Line?", "answers": ["Nami", "Luffy", "Franky", "Robin"], "correct": 1 },
+        { "question": "Mit welchem Tier reist die Thousand Sunny gelegentlich?", "answers": ["Seeschlange", "Wal", "Löwe", "Climatakt"], "correct": 2 },
+        { "question": "Welcher Strohhut ist der Koch der Bande?", "answers": ["Usopp", "Brook", "Luffy", "Sanji"], "correct": 3 },
+        { "question": "Wie heißt die Navigatorin der Strohhutbande?", "answers": ["Robin", "Hina", "Nami", "Vivi"], "correct": 2 }
+      ],
+      "mittel": [
+        { "question": "Wie heißt das erste Schiff der Strohhutbande?", "answers": ["Red Force", "Going Merry", "Sunny Go", "Thousand Sunny"], "correct": 1 },
+        { "question": "Wer tötete Portgas D. Ace in Marineford?", "answers": ["Whitebeard", "Garp", "Blackbeard", "Akainu"], "correct": 3 },
+        { "question": "Wie heißt der Samurai, der mit Ruffy in Wano kämpft?", "answers": ["Kin'emon", "Law", "Zoro", "Kanjuro"], "correct": 0 },
+        { "question": "Mit wem verbündete sich Luffy auf der Fischmenscheninsel?", "answers": ["Nami", "Robin", "Shirahoshi", "Jinbei"], "correct": 3 },
+        { "question": "Wer ist der Anführer der Revolutionsarmee?", "answers": ["Garp", "Dragon", "Sabo", "Ivankov"], "correct": 1 },
+        { "question": "Was bedeutet „Mugiwara“ auf Deutsch?", "answers": ["Meeresschildkröte", "Pirat", "Strohhut", "Fenster"], "correct": 2 },
+        { "question": "Welche zwei Teufelsfrüchte hat Blackbeard?", "answers": ["Yami Yami no Mi & Gura Gura no Mi", "Gomu Gomu no Mi & Hie Hie no Mi", "Gura Gura no Mi & Mera Mera no Mi", "Mera Mera no Mi & Yami Yami no Mi"], "correct": 0 },
+        { "question": "Welches Crewmitglied steuert das Wetter mit dem Clima-Takt?", "answers": ["Sanji", "Usopp", "Nami", "Franky"], "correct": 2 },
+        { "question": "Zu welchem Yonko gehörte Blackbeard früher?", "answers": ["Big Mom", "Kaido", "Whitebeard", "Kuma"], "correct": 2 },
+        { "question": "Wie heißt der Log-Pose mit drei Nadeln in der Neuen Welt?", "answers": ["Paradise Log Pose", "New World Log Pose", "Super Log Pose", "Ocean Pose"], "correct": 1 }
+      ],
+      "schwer": [
+        { "question": "Welcher Admiral wurde nach Sengoku Flottenadmiral?", "answers": ["Kizaru", "Green Bull", "Akainu", "Aokiji"], "correct": 2 },
+        { "question": "Wer bedrohte Whitebeard im Impel Down Level 6-Zwischenfall?", "answers": ["Marco", "Blackbeard", "Garp", "Akainu"], "correct": 1 },
+        { "question": "Wie viele Zeiger hat eine Log-Pose in der Neuen Welt?", "answers": ["1", "2", "3", "4"], "correct": 2 },
+        { "question": "Wie heißt die Teufelsfrucht, mit der Blackbeard Kräfte aufheben kann?", "answers": ["Yami Yami no Mi", "Gura Gura no Mi", "Mera Mera no Mi", "Gomu Gomu no Mi"], "correct": 0 },
+        { "question": "Wie heißt der große Schatz, dem die Serie ihren Namen verdankt?", "answers": ["WBB", "Pluton", "Poseidon", "One Piece"], "correct": 3 },
+        { "question": "Welcher Admiral trägt den Beinamen „Roter Hund“?", "answers": ["Enel", "Whitebeard", "Akainu", "Kuro"], "correct": 2 },
+        { "question": "Welcher Samurai kann mit seinem Schwert Feuer kontrollieren?", "answers": ["Kin'emon", "Kuzan", "Hawkins", "Kanjuro"], "correct": 0 },
+        { "question": "Wer besaß die Gum-Gum-Frucht, bevor sie Ruffy aß?", "answers": ["Luffy", "Shanks", "Garp", "Blackbeard"], "correct": 1 },
+        { "question": "Wie heißt die Hauptfestung der Weltregierung?", "answers": ["Egghead", "Raftel", "Sabaody", "Mary Geoise"], "correct": 3 },
+        { "question": "Wie viele Kaiser waren beim Marineford-Krieg aktiv beteiligt?", "answers": ["2", "3", "4", "5"], "correct": 2 }
+      ]
+    },
+    "bleach": {
+      "leicht": [
+        { "question": "Wie heißt der Hauptcharakter, der Shinigami-Kräfte erhält?", "answers": ["Rukia Kuchiki", "Ichigo Kurosaki", "Renji Abarai", "Kisuke Urahara"], "correct": 1 },
+        { "question": "Wie heißt Ichigos Zanpakutō?", "answers": ["Benihime", "Zangetsu", "Yoruichi", "Senbonzakura"], "correct": 1 },
+        { "question": "Wie heißt das Reich, in dem die Seelenschnitter leben?", "answers": ["Soul Society", "Hueco Mundo", "Welt der Lebenden", "Heaven"], "correct": 0 },
+        { "question": "Wer ist der Hauptantagonist der Arrancar-Saga?", "answers": ["Ulquiorra", "Yhwach", "Aizen", "Gin Ichimaru"], "correct": 2 },
+        { "question": "Wie heißt Ichigos stärkste Technik?", "answers": ["Getsuga Kuroi", "Final Getsuga Tenshō", "Saigo no Getsuga Tenshō", "Mugen Tsukuyomi"], "correct": 1 },
+        { "question": "Wie heißt der Geist von Ichigos Zanpakutō?", "answers": ["Zangetsu", "Tensa Zangetsu", "Ichimaru", "Kira"], "correct": 0 },
+        { "question": "Welches Bankai benutzt Byakuya Kuchiki?", "answers": ["Senbonzakura Kageyoshi", "Tensa Zangetsu", "Hyorinmaru", "Zanka no Tachi"], "correct": 0 },
+        { "question": "Wie heißt das Bankai von Tōshirō Hitsugaya?", "answers": ["Daiguren Hyōrinmaru", "Zabimaru", "Senka", "Sōgyo no Kotowari"], "correct": 0 },
+        { "question": "Wie heißt Ukitakes Zanpakutō?", "answers": ["Sōgyo no Kotowari", "Benihime", "Senbonzakura", "Haineko"], "correct": 0 },
+        { "question": "Wer ist zu Beginn der Serie der dienstälteste Captain?", "answers": ["Genryūsai Yamamoto", "Shunsui Kyōraku", "Ukitake", "Isshin"], "correct": 0 }
+      ],
+      "mittel": [
+        { "question": "Welche Welt ist neben Soul Society und der Welt der Lebenden eine der drei Welten in Bleach?", "answers": ["One Piece", "Hueco Mundo", "Wano", "Yonkō"], "correct": 1 },
+        { "question": "Welcher Bankai erzeugt tausende Klingen wie Kirschblüten?", "answers": ["Senbonzakura Kageyoshi", "Daiguren Hyōrinmaru", "Tensa Zangetsu", "Raijin Jakka"], "correct": 0 },
+        { "question": "Welche Technik erzeugt tausendjährige Eisgefängnisse bei Hitsugaya?", "answers": ["Sennen Hyōrō", "Sōgyo no Kotowari", "Getsuga Tenshō", "Kensei"], "correct": 0 },
+        { "question": "Wer ist Yhwachs Hauptgegner im Thousand-Year Blood War?", "answers": ["Ichigo", "Aizen", "Byakuya", "Ukitake"], "correct": 0 },
+        { "question": "Wie heißt der Geist von Ukitakes Zanpakutō?", "answers": ["Sōgyo no Kotowari", "Senbonzakura", "Benihime", "Haineko"], "correct": 0 },
+        { "question": "Welche Gestalt hat Zangetsu in Ichigos innerer Welt zuerst?", "answers": ["Alter Mann", "Hollow", "Renji", "Gin"], "correct": 0 },
+        { "question": "Wie heißt Ichigos ultimative Zanpakutō-Technik?", "answers": ["Getsuga Tenshō", "Final Getsuga Tenshō", "Bankai", "Shikai"], "correct": 1 },
+        { "question": "Welcher Captain trägt eine Haori mit Fischmotiv?", "answers": ["Ukitake", "Byakuya", "Hitsugaya", "Ichigo"], "correct": 0 },
+        { "question": "Welches Objekt ermöglichte Urahara und den Visored den Kampf gegen Aizen?", "answers": ["Hōgyoku", "Seelekristall", "Kekkai", "Hōzuki"], "correct": 0 },
+        { "question": "Wie heißt Aizens Zanpakutō, das absolute Hypnose bewirkt?", "answers": ["Kyōka Suigetsu", "Zangetsu", "Benihime", "Mugetsu"], "correct": 0 }
+      ],
+      "schwer": [
+        { "question": "Wie viele Welten gibt es im Bleach-Universum?", "answers": ["Eine", "Zwei", "Drei", "Vier"], "correct": 2 },
+        { "question": "Welcher Captain opferte sich, um den Soul King zu schützen?", "answers": ["Yamamoto", "Shunsui", "Ukitake", "Urahara"], "correct": 2 },
+        { "question": "Welche Technik löst eine Klinge aus tausenden Kirschblütenblättern aus?", "answers": ["Senbonzakura Kageyoshi", "Daiguren Hyōrinmaru", "Sōgyo no Kotowari", "Getsuga Tenshō"], "correct": 0 },
+        { "question": "Wie lautet der volle Name von Yamamotos Bankai?", "answers": ["Zanka no Tachi", "Hakka no Togame", "Akuma Kōrogi", "Enma Kōrogi"], "correct": 0 },
+        { "question": "Wer wird als Soul King bezeichnet?", "answers": ["Genryūsai Yamamoto", "Ichigo", "Yhwach", "Soul King"], "correct": 3 },
+        { "question": "Wie heißt das Reich der Hollows?", "answers": ["Hueco Mundo", "Soul Society", "Dangai", "Gehenna"], "correct": 0 },
+        { "question": "Welches Abbild von Zangetsu ist ein Quincy?", "answers": ["Zangetsu (Quincy)", "Zangetsu (Asauchi)", "Hollow Mask", "Benihime"], "correct": 0 },
+        { "question": "Welches Hauptmotiv verfolgt Aizen in der Serie?", "answers": ["Ehre", "Mäßigung", "Absolute Kontrolle", "Gerechtigkeit"], "correct": 2 },
+        { "question": "Wer besitzt ein Bankai, das Eis kontrollieren kann?", "answers": ["Okikiba", "Ukitake", "Byakuya", "Hitsugaya"], "correct": 3 },
+        { "question": "Wie heißt Ichigos ultimative Technik gegen Aizen?", "answers": ["Getsuga Tenshō", "Final Getsuga Tenshō", "Mugetsu", "Yhwach Kreuz"], "correct": 1 }
+      ]
+    }
+  }
+  

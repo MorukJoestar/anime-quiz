@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meine Anime-Seite</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: linear-gradient(to bottom, #fbeaff, #fff6f9);
+      color: #333;
+    }
+
+    header {
+      background-color: #ffb3d1;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #6d1c4d;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #6d1c4d;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background-image: url('https://i.imgur.com/ozAxlF2.jpg');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+
+    .quiz {
+      background-color: #fff0f6;
+      padding: 30px;
+      margin: 20px auto;
+      max-width: 600px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #ff6f91;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ff4e7a;
+    }
+
+    footer {
+      background-color: #ffe0ec;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌸 Anime World 🌸</h1>
+    <nav>
+      <a href="#">Startseite</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Willkommen in der Welt der Anime!</h2>
+      <p>Entdecke spannende News, Quizze und Empfehlungen!</p>
+    </section>
+
+    <section id="quiz" class="quiz">
+        <h3>Anime Quiz: Welches möchtest du spielen?</h3>
+        <div id="quiz-select">
+          </div>
+          <div id="difficulty-select" style="display:none;">
+          </div>
+          <div id="quiz-container"></div> 
+          <div id="affiliate-box"></div>         
+      </section>
+      
+      
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Anime World | Affiliate-Links möglich | Impressum folgt</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
